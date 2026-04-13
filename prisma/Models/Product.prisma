@@ -1,0 +1,17 @@
+model Products {
+  productId    String   @id @default(uuid()) @map("product_id") @db.Uuid
+  categoryId   String   @db.Uuid
+  productName  String
+  ProductImage String
+  discription  String
+  price        Float
+  rating       Float
+  color        String
+  avilabel     Boolean  @default(false)
+  megermints   String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  deletedAt    DateTime
+
+  @@map("Products")
+}

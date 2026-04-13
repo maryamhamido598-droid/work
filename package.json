@@ -1,0 +1,33 @@
+{
+  "name": "work",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "prisma:st": "npx prisma studio",
+    "prisma:f": "npx prisma format --schema prisma/Models/",
+    "prisma:g": "npx prisma generate --schema prisma/Models/",
+    "prisma:push": "npx prisma db push --schema prisma/Models/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.7.0",
+    "@prisma/client": "^7.7.0",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "prisma": "^7.7.0",
+    "tsx": "^4.21.0"
+  }
+}

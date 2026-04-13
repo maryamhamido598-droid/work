@@ -1,0 +1,15 @@
+model User {
+  userId    String    @id @default(uuid()) @map("user_id") @db.Uuid
+  fName     String    @db.VarChar(20)
+  lName     String    @db.VarChar(20)
+  email     String    @unique
+  Password  String
+  DOB       DateTime
+  OTP       String?   @map("otp")
+  address   String
+  createdAt DateTime  @default(now()) @map("created_at")
+  uptadetAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  @@map("users")
+}
